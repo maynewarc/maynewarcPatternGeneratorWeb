@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="patternGeneratorWeb.css">
+    <title>Pattern Generator</title>
+</head>
+<body>
+    <div id="myDiv">
+        <h1>Pattern Generator</h1>
+        <p>Type a number from 1-10. Then, choose your desired pattern.</p>
+        <label for="myRows">Rows: </label>
+        <input type="number" id="myRows" min="1" max="10" value="5">
+        <br><br>
+        <label for="myPattern">Choose Pattern:</label>
+        <select id="myPattern">
+            <option value="triangle">Triangle</option>
+            <option value="invTriangle">Inverted Triangle</option>
+            <option value="pyramid">Pyramid</option>
+        </select>
+        <br><br>
+        <button id="generateBtn">Generate</button>
+        <br><br>
+        <div id="myOutput"></div>
+    </div>
+
+    <script src="patternGeneratorWeb.js"></script>
+</body>
+</html>

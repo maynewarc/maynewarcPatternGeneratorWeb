@@ -1,0 +1,1 @@
+This is a Pattern Generator Code that i created to practice for loops.

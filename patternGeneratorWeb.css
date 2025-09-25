@@ -1,0 +1,89 @@
+body {
+    font-family: 'Courier New', sans-serif, monospace;
+    font-size: 20px;
+    background: linear-gradient(to right, lightsalmon, lightcoral);
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+#myDiv {
+    background: linear-gradient(lightcoral, lightsalmon);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 
+        0 7px 0 salmon,
+        0 5px 10px rgba(0, 0, 0, 0.2);
+    width: 300px;
+    color: darkred;
+}
+
+h1 {
+    text-align: center;
+}
+
+#myRows {
+    color: darkred;
+    background: linear-gradient(lightcoral, lightsalmon);
+    border: 1px solid darksalmon;
+    box-shadow: inset 0px 5px 10px rgba(0, 0, 0, 0.1);
+    flex: 1;
+    padding: 10px;
+    outline: none;
+}
+
+#myPattern {
+    color: darkred;
+    background: linear-gradient(lightcoral, lightsalmon);
+    border: 1px solid darksalmon;
+    box-shadow: inset 0px 5px 10px rgba(0, 0, 0, 0.1);
+    flex: 1;
+    padding: 10px;
+    outline: none;
+}
+
+option {
+    color: darkred;
+    background-color: lightcoral;
+}
+
+#generateBtn {
+    padding: 10px 20px;
+    font-size: 1.25em;
+    border: none;
+    color: darkred;
+    background-color: lightsalmon;
+    box-shadow: 0px 5px 0px coral;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.5s;
+    position: relative;
+    top: 0px;
+    margin: 0 auto;
+    display: block;
+    width: fit-content;
+}
+
+#generateBtn:hover {
+    border-color: darksalmon;
+    color: crimson;
+    background-color: lightsalmon;
+}
+
+#generateBtn:active {
+    box-shadow:
+        0px 2px 0px darksalmon,
+        0px 5px 8px rgba(0, 0, 0, 0.3);
+    top: 6px;
+    background-color: lightsalmon;
+}
+
+#myOutput {
+    white-space: pre; /* preserve spaces and line breaks */
+    width: 200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    background-color: lightcoral;
+    color: crimson;
+}
